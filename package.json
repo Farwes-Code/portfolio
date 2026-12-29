@@ -7,8 +7,7 @@
     "build": "next build && node scripts/flatten-segments.mjs",
     "start": "next start",
     "lint": "eslint",
-    "preview": "npm run build && wrangler dev",
-    "deploy": "npm run build && wrangler deploy"
+    "preview": "npm run build && wrangler pages dev"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
