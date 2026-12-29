@@ -21,14 +21,12 @@ export const profile = {
   aboutHeading: "An IT undergrad fueled by [code] & [curiosity]",
   bio: "AI engineer based in Kinniya, Sri Lanka, finishing a Higher National Diploma in Information Technology at SLIATE. I build AI-powered products: offline meeting transcription in Tamil, Sinhala and English, face-recognition photo search, a video-answering learning assistant and Gemini-powered apps, shipped on Flutter, React and Node.js. Always building, always learning, always shipping.",
   email: "buharitheen.farwes@icloud.com",
-  cv: "/Mohamed_Farwes_CV.pdf",
   photo: "/images/farwes.jpg",
   portrait: "/images/farwes-portrait.png",
   socials: [
     { label: "GitHub", href: "https://github.com/Farwes-Code", icon: "github" },
     { label: "LinkedIn", href: "https://linkedin.com/in/mohamed-farwes", icon: "linkedin" },
     { label: "Email", href: "mailto:buharitheen.farwes@icloud.com", icon: "mail" },
-    { label: "Résumé", href: "/Mohamed_Farwes_CV.pdf", icon: "file" },
   ],
 };
 

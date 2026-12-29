@@ -143,7 +143,7 @@ export default function About() {
             {domain}
           </TLink>
           <Marquee items={contactChips} className="mt-12 border-y border-white/10 py-4 font-mono text-xs uppercase tracking-[0.2em] text-zinc-500" />
-          <FadeIn className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4">
+          <FadeIn className="mt-12 grid grid-cols-3 gap-4">
             {profile.socials.map((s) => (
               <TLink
                 key={s.label}
