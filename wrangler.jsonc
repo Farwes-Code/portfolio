@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers config: serves the static export in ./out (built by `npm run build`).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "farwes",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    // `/about` serves about.html; unknown paths get the exported 404 page
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
